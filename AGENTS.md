@@ -149,3 +149,17 @@ editors keep answering tool calls with an old build).
 - Commits: `<type>(<scope>): <description>`, `Closes #N`. Never `git add -A`; never commit
   `bin/`/`obj/`/`.godot/`/`*.uid`.
 - Releases are a manual `release.yml` dispatch; see `docs/RELEASING.md`.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live in GitHub Issues on `herm1t0/Godot-MCP`; use the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Use the five default triage labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, and `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one root `GLOSSARY.md` and `docs/adr/`. See `docs/agents/domain.md`.
